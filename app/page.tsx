@@ -1,4 +1,3 @@
-
 import Link from "next/link";
 import { projects } from "@/data/projects";
 import ProjectCard from "@/components/ProjectCard";
@@ -6,7 +5,7 @@ import ProjectCard from "@/components/ProjectCard";
 const skills = [
   {
     title: "Data Analytics",
-    items: ["Python", "SQL", "Excel", "Power BI", "Data Visualization"],
+    items: ["Python", "SQL", "Excel", "Power BI", "Data Visualization", "Tableau", "Qliksense"],
   },
   {
     title: "Analytical Methods",
@@ -19,7 +18,7 @@ const skills = [
   },
   {
     title: "Software Development",
-    items: ["TypeScript", "Next.js", "Git", "MySQL", "DBeaver", "Railway"],
+    items: ["TypeScript", "Next.js", "Git", "MySQL", "DBeaver", "Railway", "Spring Boot", "PostgreSQL", "Thymeleaf"],
   },
 ];
 
