@@ -18,7 +18,7 @@ const skills = [
   },
   {
     title: "Software Development",
-    items: ["TypeScript", "Next.js", "Git", "MySQL", "DBeaver", "Railway", "Spring Boot", "PostgreSQL", "Thymeleaf"],
+    items: ["TypeScript", "Next.js", "Git", "MySQL", "DBeaver", "Railway", "Spring Boot", "PostgreSQL", "Thymeleaf", "IntelliJ IDEA"],
   },
 ];
 

@@ -27,4 +27,13 @@ export const projects: Project[] = [
     technologies: ["Next.js", "TypeScript", "DBeaver", "Railway", "MySQL"],
     github: "https://github.com/nooooooa/binus-peduli",
   },
+  {
+    title: "Inventory Management System",
+    category: "Web Development",
+    description:
+      "A web application built with Spring Boot, PostgreSQL, Thymeleaf, and Bootstrap.",
+    image: "/images/projects/inventory.png",
+    technologies: ["Spring Boot", "PostgreSQL", "Thymeleaf", "Bootstrap"],
+    github: "https://github.com/nooooooa/Inventory_system_management",
+  },
 ];
