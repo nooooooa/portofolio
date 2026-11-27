@@ -36,4 +36,13 @@ export const projects: Project[] = [
     technologies: ["Spring Boot", "PostgreSQL", "Thymeleaf", "Bootstrap"],
     github: "https://github.com/nooooooa/Inventory_system_management",
   },
+  {
+    title: "Churn Prediction Model",
+    category: "Data Science",
+    description:
+      "A machine learning model for predicting customer churn based on historical data.",
+    image: "/images/projects/churn.png",
+    technologies: ["Python","Pandas","NumPy","SQL","PostgreSQL","Scikit-learn","Matplotlib","Seaborn"],
+    github: "https://github.com/nooooooa/customer_churn_prediction",
+  },
 ];
