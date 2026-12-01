@@ -68,13 +68,13 @@ export default function Home() {
               Explore Projects ↗
             </Link>
 
-            <a
+            {/* <a
               href="/cv.pdf"
               download
               className="rounded-lg border border-white/15 px-5 py-3 text-sm transition-colors hover:border-white/30"
             >
               Download CV ↓
-            </a>
+            </a> */}
           </div>
 
           <div className="mt-8 flex flex-wrap gap-x-4 gap-y-2 text-sm text-[#8B949E]">
