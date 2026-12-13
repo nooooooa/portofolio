@@ -15,7 +15,7 @@ export const projects: Project[] = [
     description:
       "Analyzing Cafe Sale data to identify sales trends, customer behavior, and transaction patterns..",
     image: "/images/projects/data-analysis.png",
-    technologies: ["Python", "Pandas", "Data Visualization"],
+    technologies: ["Python", "Pandas", "Matplotlib"],
     github: "https://github.com/nooooooa/cafe_sale_analytics",
   },
   {
@@ -44,5 +44,23 @@ export const projects: Project[] = [
     image: "/images/projects/churn.png",
     technologies: ["Python","Pandas","NumPy","SQL","PostgreSQL","Scikit-learn","Matplotlib","Seaborn"],
     github: "https://github.com/nooooooa/customer_churn_prediction",
+  },
+  {
+    title: "Cafe Sale Analytics",
+    category: "Data Analytics",
+    description:
+      "Cleaned 10,000 cafe transaction records and analyzed sales trends, product performance, and payment methods using Python, Pandas, and Matplotlib.",
+    image: "/images/projects/data-analysis.png",
+    technologies: ["Python", "Pandas", "Matplotlib"],
+    github: "https://github.com/nooooooa/cafe_sale_analytics",
+  },
+  {
+    title: "Cafe Sale Analytics",
+    category: "Data Analytics",
+    description:
+      "Cleaned 10,000 cafe transaction records and analyzed sales trends, product performance, and payment methods using Python, Pandas, and Matplotlib.",
+    image: "/images/projects/data-analysis.png",
+    technologies: ["Python", "Pandas", "Matplotlib"],
+    github: "https://github.com/nooooooa/cafe_sale_analytics",
   },
 ];
